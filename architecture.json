@@ -1,0 +1,160 @@
+{
+  "book_id": "gilded-age-american-maximalist-individual-collective",
+  "title": "The Gilded Continuum",
+  "tagline": "In an age of glittering syndicates, one woman must choose between the collective dream she built and the individual truth that could shatter it.",
+  "target_words": 70000,
+  "actual_words": 59770,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Alchemy of Collective Ambition",
+    "The Architecture of Exclusion",
+    "The Individual as Disruptive Force",
+    "The Fragility of Gilded Reality"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Syndicate",
+      "words": 2500
+    },
+    {
+      "ch": 2,
+      "title": "The Ledger and the Land",
+      "words": 2480
+    },
+    {
+      "ch": 3,
+      "title": "Unscripted Elements",
+      "words": 2490
+    },
+    {
+      "ch": 4,
+      "title": "The Machinery of Continuity",
+      "words": 2490
+    },
+    {
+      "ch": 5,
+      "title": "A Different Kind of Air",
+      "words": 2490
+    },
+    {
+      "ch": 6,
+      "title": "The Prospectus of Self",
+      "words": 2490
+    },
+    {
+      "ch": 7,
+      "title": "Colligated Will",
+      "words": 2490
+    },
+    {
+      "ch": 8,
+      "title": "Fault Lines in the Foundation",
+      "words": 2490
+    },
+    {
+      "ch": 9,
+      "title": "The Price of a Name",
+      "words": 2490
+    },
+    {
+      "ch": 10,
+      "title": "Whispers in the Palm Court",
+      "words": 2490
+    },
+    {
+      "ch": 11,
+      "title": "The Surveyor's Report",
+      "words": 2490
+    },
+    {
+      "ch": 12,
+      "title": "Editing the World",
+      "words": 2490
+    },
+    {
+      "ch": 13,
+      "title": "The Furnace and the Forge",
+      "words": 2490
+    },
+    {
+      "ch": 14,
+      "title": "Subscriptions of the Soul",
+      "words": 2490
+    },
+    {
+      "ch": 15,
+      "title": "The Bored Heirs' Gambit",
+      "words": 2490
+    },
+    {
+      "ch": 16,
+      "title": "Reality's Intrusion",
+      "words": 2490
+    },
+    {
+      "ch": 17,
+      "title": "The Mental Ledger Grows",
+      "words": 2490
+    },
+    {
+      "ch": 18,
+      "title": "A Window Thrown Open",
+      "words": 2490
+    },
+    {
+      "ch": 19,
+      "title": "The Bubble's Membrane",
+      "words": 2490
+    },
+    {
+      "ch": 20,
+      "title": "Convergence and Divergence",
+      "words": 2490
+    },
+    {
+      "ch": 21,
+      "title": "The Quartz-Eyed Question",
+      "words": 2490
+    },
+    {
+      "ch": 22,
+      "title": "The Final Tally",
+      "words": 2490
+    },
+    {
+      "ch": 23,
+      "title": "Before the Pop",
+      "words": 2490
+    },
+    {
+      "ch": 24,
+      "title": "The Last Thing",
+      "words": 2470
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a character from outside the 'gilded continuum'—a factory worker, a homesteader, a displaced Native American—encounters the world of the Aethelstan Syndicate for the first time, highlighting the violent contrast in realities.",
+      "Draft a private journal entry from Elara's perspective the night after the syndicate launch, capturing her dual pride in her architecture and her unease about Silas Thorne's disruption.",
+      "Imagine a conversation between Cornelius Vanderbilt Chase and a historical Gilded Age figure like Andrew Carnegie or J.P. Morgan, debating the nature of 'collective enterprise' versus ruthless individualism.",
+      "Create a 'prospectus' for a counter-syndicate, proposed by Silas Thorne or a like-minded character, outlining a business built on a radically different set of values than the Aethelstan."
+    ],
+    "technical": [
+      "Build an interactive 'Ledger' visualization that maps the social and financial connections of the syndicate members, allowing users to see the network Elara mentally maintains.",
+      "Design a 'Continuity Engine' text generator that produces promotional copy for the Aethelstan Syndicate's hotels in the ornate, persuasive style of Cornelius Vanderbilt Chase."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Edith Wharton",
+      "Upton Sinclair",
+      "Henry James",
+      "Thorstein Veblen"
+    ]
+  },
+  "cover_prompt": "A woman stands at the precipice of a colossal, gilded vault door within a breathtakingly opulent boardroom, her hand hesitating over a single, archaic brass keyhole that disrupts the seamless, art nouveau metalwork, symbolizing the pivotal choice between unity and truth. The scene is set in the heart of a sky-high syndicate tower, where intricate clockwork mechanisms of gold and brass are woven into the marble architecture and stained-glass ceilings depicting idealized industrial triumphs, yet cracks of tarnished metal and dusty, forgotten ledgers subtly spiderweb through the glittering facade, revealing the fragility beneath. In the hyper-detailed, symbolically rich style of Remedios Varo and the atmospheric grandeur of Albert Bierstadt's landscapes, blended with the intricate linework of Aubrey Beardsley. A centered, book-cover composition with a dramatic low-angle shot, making the vault door loom over both the protagonist and the viewer, emphasizing its monumental scale and the weight of her decision. Dramatic chiaroscuro lighting from a single, massive skylight cuts through the amber-hazed air, casting long, decisive shadows and illuminating swirling motes of dust, with a color palette of burnished golds, deep mahoganies, oxidized brass greens, and cold marble white against pockets of velvety, oppressive shadow. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
